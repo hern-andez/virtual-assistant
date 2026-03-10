@@ -1,0 +1,37 @@
+@config "../../tailwind.config.ts";
+@import "tailwindcss";
+@plugin "@iconify/tailwind4";
+
+* {
+  font-family: sans-serif;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.material-symbols-outlined {
+  user-select: none;
+}
+
+button *,
+a * {
+  pointer-events: none;
+}
+
+button:enabled,
+[role="button"] {
+  user-select: none;
+  cursor: pointer;
+}
+
+button:enabled {
+  transition: filter 0.4s;
+}
+
+button:enabled:hover {
+  filter: brightness(93%);
+}
+
+button:disabled {
+  cursor: not-allowed;
+}

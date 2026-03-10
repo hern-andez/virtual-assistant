@@ -1,0 +1,30 @@
+{
+  "userLogin": {
+    "interface": {
+      "infoBtn": "Your Voice AI",
+      "title": "World of<br>Voices AI!",
+      "paragraph": "Let's dive in and enjoy the world of voices!",
+      "startBtn": "Start Now",
+      "RegisterBtn": "Register"
+    },
+    "form": {
+      "withGoogle": "Continue with Google",
+      "withApple": "Continue with Apple",
+      "withFacebook": "Continue with Facebook",
+      "secondOption": "or",
+      "inputEmail": "Email",
+      "inputPassword": "PassWord",
+      "register": {
+        "type": "Sing Up",
+        "inputName": "Full Name",
+        "msgChangeType": "Already have an account?",
+        "changeType": "Log in"
+      },
+      "login": {
+        "type": "Log in",
+        "msgChangeType": "Don't have an account?",
+        "changeType": "Sing Up"
+      }
+    }
+  }
+}

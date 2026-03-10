@@ -1,0 +1,28 @@
+{
+  "name": "virtual-assistent",
+  "description": "Virtual assistant with voice recognition designed to help you with everyday activities using spoken commands",
+  "homepage": "https://hern-andez/virtual-assistant#readme",
+  "keywords": [
+    "ia",
+    "assistant",
+    "virtual",
+    "virtual assistant"
+  ],
+  "bugs": {
+    "url": "https://hern-andez/virtual-assistant/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hern-andez/virtual-assistant"
+  },
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Jesus Hernandez",
+  "license": "ISC",
+  "dependencies": {
+    "zod": "^4.1.12"
+  }
+}
